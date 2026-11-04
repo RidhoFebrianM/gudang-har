@@ -1,0 +1,3 @@
+# Vercel CLI tidak membaca .gitignore: jangan pernah upload kunci rahasia.
+.env*
+!.env.example

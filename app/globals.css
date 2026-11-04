@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+/* Token desain PRD bagian 8.1. Ubah warna hanya di sini. */
+@theme {
+  --color-ground: #eef0ee;
+  --color-panel: #ffffff;
+  --color-line: #cdd2d6;
+  --color-line-soft: #dde1e3;
+  --color-input-border: #8a949b;
+  --color-ink: #14191d;
+  --color-muted: #4a535a;
+  --color-placeholder: #6b747b;
+  --color-brand: #0a4d78;
+  --color-brand-hover: #063654;
+  --color-keluar: #b4410e;
+  --color-stripe: #f2b705;
+  --color-aman-text: #1f5e36;
+  --color-aman-dot: #2e8049;
+  --color-menipis-text: #6e4700;
+  --color-menipis-bg: #fbebc4;
+  --color-menipis-border: #e2bd62;
+  --color-menipis-icon: #b27800;
+  --color-habis: #a3271f;
+  --color-error-text: #8e1f17;
+  --color-error-bg: #f8e1de;
+  --color-error-border: #d9a39c;
+
+  --font-sans: var(--font-plex-sans);
+  --font-mono: var(--font-plex-mono);
+
+  --radius-panel: 6px;
+  --radius-badge: 4px;
+}
+
+html {
+  font-variant-numeric: tabular-nums;
+}
+
+body {
+  background: var(--color-ground);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  font-size: 16px;
+}
+
+::placeholder {
+  color: var(--color-placeholder);
+  opacity: 1;
+}
