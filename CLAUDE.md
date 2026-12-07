@@ -1,6 +1,7 @@
 # CLAUDE.md — Gudang HAR · PLN Indonesia Power
 
 Acuan lengkap: `PRD.md`. File ini ringkasan aturan yang wajib diikuti di setiap sesi.
+Status, riwayat, cara deploy & pemulihan: `SESSION.md` (baca dulu saat melanjutkan).
 
 ## Cara kerja
 - Kerjakan bertahap sesuai PRD bagian 11. Di akhir setiap tahap: jalankan app, sebutkan apa yang bisa dicoba, tunggu konfirmasi.
